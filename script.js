@@ -9,7 +9,8 @@ const projects = [
   { name: "Real Estate Website", desc: "An interactive property browsing interface created to practise React and frontend development.", image: "assets/real-estate.jpeg", tech: ["React JS", "HTML", "CSS"], live: "https://real-state-web.kashishvermav4.workers.dev/", github: "https://github.com/kashishverma-22" },
   { name: "Spotify Clone", desc: "A responsive music-inspired website focused on clean UI, CSS styling and JavaScript interactions.", image: "assets/spotify-clone.jpeg", tech: ["HTML", "CSS", "JavaScript"], live: "https://kashishverma-22.github.io/spotify_clone/", github: "https://github.com/kashishverma-22/spotify_clone" },
   { name: "Coffee Shop Website", desc: "A mobile-friendly coffee shop website built with Bootstrap components and custom styling.", image: "assets/coffee-shop.jpeg", tech: ["HTML", "CSS", "Bootstrap"], live: "https://kashishverma-22.github.io/coffeeProject/", github: "https://github.com/kashishverma-22/coffeeProject" },
-  { name: "Calculator", desc: "A simple browser calculator created to practise JavaScript logic and responsive page styling.", image: "assets/calculator.jpeg", tech: ["HTML", "CSS", "JavaScript"], live: "https://kashishverma-22.github.io/calculator/", github: "https://github.com/kashishverma-22/calculator" }
+  { name: "Calculator", desc: "A simple browser calculator created to practise JavaScript logic and responsive page styling.", image: "assets/calculator.jpeg", tech: ["HTML", "CSS", "JavaScript"], live: "https://kashishverma-22.github.io/calculator/", github: "https://github.com/kashishverma-22/calculator" },
+  { name: "Lotus Project", desc: "A responsive website project built with HTML, CSS and JavaScript.", image: "assets/Lotus.jpeg", tech: ["HTML", "CSS", "JavaScript"], live: "https://kashishverma-22.github.io/LotusProject/", github: "https://github.com/kashishverma-22/LotusProject" }
 ];
 
 document.getElementById("skillGrid").innerHTML = skills.map(([name, icon]) => `
